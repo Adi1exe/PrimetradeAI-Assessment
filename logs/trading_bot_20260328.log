@@ -1,0 +1,28 @@
+2026-03-28 00:44:07 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-28 00:44:07 | DEBUG    | trading_bot.client | REQUEST  GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-03-28 00:44:08 | DEBUG    | trading_bot.client | RESPONSE 200 | body={}
+2026-03-28 00:44:08 | INFO     | trading_bot.client | Ping successful — testnet is reachable.
+2026-03-28 00:44:08 | INFO     | trading_bot.orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-03-28 00:44:08 | DEBUG    | trading_bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1774638848747, 'signature': '***'}
+2026-03-28 00:44:09 | DEBUG    | trading_bot.client | RESPONSE 400 | body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-28 00:44:09 | ERROR    | trading_bot.client | API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 00:44:09 | ERROR    | trading_bot.cli | BinanceAPIError: Binance API Error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 00:44:50 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-28 00:44:50 | DEBUG    | trading_bot.client | REQUEST  GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-03-28 00:44:51 | DEBUG    | trading_bot.client | RESPONSE 200 | body={}
+2026-03-28 00:44:51 | INFO     | trading_bot.client | Ping successful — testnet is reachable.
+2026-03-28 00:44:51 | INFO     | trading_bot.orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-03-28 00:44:51 | DEBUG    | trading_bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1774638891137, 'signature': '***'}
+2026-03-28 00:44:51 | DEBUG    | trading_bot.client | RESPONSE 400 | body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-28 00:44:51 | ERROR    | trading_bot.client | API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 00:44:51 | ERROR    | trading_bot.cli | BinanceAPIError: Binance API Error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 00:45:01 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-28 00:45:01 | DEBUG    | trading_bot.client | REQUEST  GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2026-03-28 00:45:02 | DEBUG    | trading_bot.client | RESPONSE 200 | body={}
+2026-03-28 00:45:02 | INFO     | trading_bot.client | Ping successful — testnet is reachable.
+2026-03-28 00:45:02 | INFO     | trading_bot.orders | Placing LIMIT order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.05', 'price': '3200', 'timeInForce': 'GTC'}
+2026-03-28 00:45:02 | DEBUG    | trading_bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.05', 'price': '3200', 'timeInForce': 'GTC', 'timestamp': 1774638902471, 'signature': '***'}
+2026-03-28 00:45:02 | DEBUG    | trading_bot.client | RESPONSE 200 | body={"orderId":8621797679,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"qcae25tZtHxK7Hshl7fDnz","price":"3200.00","avgPrice":"0.00","origQty":"0.050","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi
+2026-03-28 00:45:02 | INFO     | trading_bot.orders | LIMIT order placed successfully. orderId=8621797679
+2026-03-28 00:45:02 | INFO     | trading_bot.cli | Order completed: {'orderId': 8621797679, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'qcae25tZtHxK7Hshl7fDnz', 'price': '3200.00', 'avgPrice': '0.00', 'origQty': '0.050', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774638906439}
+2026-03-28 00:45:14 | ERROR    | trading_bot.cli | Validation failed: Price is required for STOP_MARKET orders.
